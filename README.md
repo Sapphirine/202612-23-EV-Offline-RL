@@ -25,11 +25,10 @@ Authors: Alex Lynch, Ala Al-Shargabi, Sam Nawaly Abdella
 8. [Notebook guide](#notebook-guide)
 9. [Reproducing the main results](#reproducing-the-main-results)
 10. [Kafka streaming demo](#kafka-streaming-demo)
-11. [Known issues and tips](#known-issues-and-tips)
-12. [Limitations](#limitations)
-13. [Future work](#future-work)
-14. [Acknowledgements](#acknowledgements)
-15. [References](#references)
+11. [Limitations](#limitations)
+12. [Future work](#future-work)
+13. [Acknowledgements](#acknowledgements)
+14. [References](#references)
 
 ---
 
@@ -270,15 +269,6 @@ Each experiment run trains TD3+BC for 50k steps (3 seeds per configuration); the
 **To run it:** use a CPU runtime and run cells 0, 1, 4 and 5 (setup, broker, streaming simulator, producer script), then cell 6 to stream. Cell 7 renders a backup video from the saved log.
 
 On the demo drive, TD3+BC scores −168.5 vs. −206.7 for the filter (after energy correction), matching the offline evaluation. The streaming simulator reproduces the batch simulator's rewards exactly.
-
-## Known issues and tips
-
-- **Use PySpark 4.x.** PySpark 3.5 fails on Colab's Python 3.13.
-- **Use `importlib.reload`, not `%autoreload`.** `%autoreload` fails on Python 3.13.
-- **Set `PYTHONPATH`**, as in the setup cell, or Spark workers can't import `evrl`.
-- **Verify large Drive writes.** Write locally, check row counts, then copy (see `write_then_copy`).
-- **Don't edit `src/` between experiment runs.** Each result records a fingerprint of the code; mixed fingerprints make runs incomparable, and `13_results` warns about them.
-- **Kafka doesn't survive a runtime restart.** Re-run the setup and broker cells before streaming.
 
 ## Limitations
 

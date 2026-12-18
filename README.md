@@ -9,8 +9,7 @@ Authors: Alex Lynch, Ala Al-Shargabi, Sam Nawaly Abdella
 **Links:**
 
 - Slides: https://docs.google.com/presentation/d/1pYLpp-1PPtxK5gmNXXyqOeFIOoUlhNW4/edit?usp=sharing&ouid=110464894568152717930&rtpof=true&sd=true 
-- YouTube: https://...
-- Report: https://...
+- YouTube: https://www.youtube.com/watch?v=j7hDByDqf6Y
 ---
 
 ## Table of contents

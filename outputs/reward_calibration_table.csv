@@ -1,0 +1,6 @@
+,battery_only,lowpass_filter,filter better?
+old default,-50.5,-94.8,False
+break-even,-164.5,-164.5,False
+dollar low,-107.7,-129.8,False
+dollar central,-262.7,-224.6,True
+dollar high,-412.1,-316.1,True

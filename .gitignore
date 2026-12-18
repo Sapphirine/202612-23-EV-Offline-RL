@@ -1,0 +1,8 @@
+# Large or rebuildable data (see README for how to regenerate)
+data/
+runs_test/
+d3rlpy_logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.tmp

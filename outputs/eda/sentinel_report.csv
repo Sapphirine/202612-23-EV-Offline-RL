@@ -1,0 +1,9 @@
+check,value
+rows,15115054
+oat_missing,6989542
+oat_eq_minus40,952
+oat_above_45,15031
+soc_eq_0,471866
+accel_outlier_rows,0
+distinct_trip_ids,4012
+distinct_vehicle_trips,28716

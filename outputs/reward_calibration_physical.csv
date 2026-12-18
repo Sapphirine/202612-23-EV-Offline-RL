@@ -1,0 +1,3 @@
+controller,mean_peak_i,mean_rms_i,total_ah,total_loss_kwh,unmet_kw_s,soc_in_band
+battery_only,92.945,27.623,12429.477,55.704,153.998,1.0
+lowpass_filter,51.376,20.495,10130.311,245.669,153.998,0.955

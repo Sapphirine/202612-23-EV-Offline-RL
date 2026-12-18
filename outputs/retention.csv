@@ -1,0 +1,6 @@
+stage,rows,trips
+raw,22436808,32552
+drop missing key fields,22435412,32545
+drop impossible speed,22435412,32545
+drop duplicate timestamps,22435412,32545
+resampled 1 Hz (segments >= 2 min),15115054,28716

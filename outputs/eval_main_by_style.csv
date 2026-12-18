@@ -1,0 +1,4 @@
+cluster_name,battery_only,bc,cql,iql,lowpass_filter,td3bc
+"high speed, few stops",-860.7,-852.8,-838.5,-789.2,-782.1,-761.3
+"low speed, frequent idling",-191.0,-182.1,-159.3,-150.1,-158.5,-145.9
+"moderate speed, little idling",-184.4,-149.5,-158.2,-142.0,-137.7,-135.9

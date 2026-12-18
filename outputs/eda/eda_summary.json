@@ -1,0 +1,25 @@
+{
+  "timeseries_rows": 15115054,
+  "episodes_rows": 35567,
+  "retention_warnings": [
+    "Stage 'drop impossible speed' removed 0 rows and 0 trips (check the filter ran, or say so on the slide).",
+    "Stage 'drop duplicate timestamps' removed 0 rows and 0 trips (check the filter ran, or say so on the slide)."
+  ],
+  "distribution_sample_rows": 152377,
+  "speed_stopped_frac": 0.19259468292458837,
+  "speed_moving_median_mps": 13.200038850038855,
+  "speed_p95_mps": 22.77777777777778,
+  "speed_max_mps": 41.2,
+  "accel_std": 0.5307481669035726,
+  "accel_abs_gt3_frac": 6.562670219258812e-05,
+  "accel_outlier_frac": 0.0,
+  "n_segments": 35567,
+  "duration_median_min": 5.283333333333333,
+  "duration_p90_min": 13.783333333333333,
+  "gps_points_plotted": 75760,
+  "gps_points_trimmed": 306,
+  "gps_extent_km": [
+    10.5,
+    11.0
+  ]
+}

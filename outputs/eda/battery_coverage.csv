@@ -1,0 +1,6 @@
+veh_type,vehicles,seconds,hours,seconds_with_battery_data,share_with_battery_data_pct,share_current_pct,share_voltage_pct,share_soc_pct
+EV,3,255070,70.9,255070,100.0,100.0,100.0,100.0
+PHEV,24,1988451,552.3,1987780,99.97,99.97,99.97,99.97
+HEV,93,3419913,950.0,5333,0.16,0.16,0.16,0.16
+ICE,264,9451620,2625.4,0,0.0,0.0,0.0,0.0
+ALL,384,15115054,4198.6,2248183,14.87,14.87,14.87,14.87
